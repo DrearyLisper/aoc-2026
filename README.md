@@ -1,0 +1,17 @@
+[![Run tests](https://github.com/DrearyLisper/aoc-2026/actions/workflows/test.yml/badge.svg)](https://github.com/DrearyLisper/aoc-2026/actions/workflows/test.yml)
+
+# Solving AoC 2026 problems in Gleam
+
+![Logo](https://raw.githubusercontent.com/DrearyLisper/aoc-2026/main/images/logo.png)
+
+See https://adventofcode.com/2026 for problems.
+
+## Day 1: Dusty Shed
+
+[Full Solution](https://github.com/DrearyLisper/aoc-2026/tree/main/src/day01/main.gleam)
+
+``` bash
+aoc-2026$ gleam run --module day01/main
+16309368
+60294190
+```
