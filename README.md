@@ -15,3 +15,13 @@ aoc-2026$ gleam run --module day01/main
 16309368
 60294190
 ```
+
+## Day 2: Fulminating Farmland
+
+[Full Solution](https://github.com/DrearyLisper/aoc-2026/tree/main/src/day02/main.gleam)
+
+``` bash
+aoc-2026$ gleam run --module day02/main
+3645
+5887
+```
