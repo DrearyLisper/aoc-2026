@@ -7,7 +7,7 @@ import gleam/result
 import gleam/string
 import utils
 
-fn part01(content: String) -> String {
+pub fn part01(content: String) -> String {
   let increment = fn(x) {
     case x {
       option.Some(i) -> i + 1
@@ -25,7 +25,7 @@ fn part01(content: String) -> String {
   |> int.to_string
 }
 
-fn part02(content: String) -> String {
+pub fn part02(content: String) -> String {
   let increment = fn(x) {
     case x {
       option.Some(i) -> i + 1
