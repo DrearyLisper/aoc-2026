@@ -25,3 +25,13 @@ aoc-2026$ gleam run --module day02/main
 3645
 5887
 ```
+
+## Day 3: Foggy Forest
+
+[Full Solution](https://github.com/DrearyLisper/aoc-2026/tree/main/src/day03/main.gleam)
+
+``` bash
+aoc-2026$ gleam run --module day03/main
+364
+1594
+```
