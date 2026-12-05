@@ -1,6 +1,7 @@
 import day01/main as day01
 import day02/main as day02
 import day03/main as day03
+import day04/main as day04
 import gleeunit
 import utils
 
@@ -42,4 +43,16 @@ pub fn day03_part2_test() {
   let assert Ok(content) = utils.read_input("03")
 
   assert day03.part02(content) == "1594"
+}
+
+pub fn day04_part1_test() {
+  let assert Ok(content) = utils.read_input("04")
+
+  assert day04.part01(content) == "7918"
+}
+
+pub fn day04_part2_test() {
+  let assert Ok(content) = utils.read_input("04")
+
+  assert day04.part02(content) == "1738"
 }

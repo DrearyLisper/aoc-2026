@@ -35,3 +35,13 @@ aoc-2026$ gleam run --module day03/main
 364
 1594
 ```
+
+## Day 4: Perilous Pier
+
+[Full Solution](https://github.com/DrearyLisper/aoc-2026/tree/main/src/day04/main.gleam)
+
+``` bash
+aoc-2026$ gleam run --module day04/main
+7918
+1738
+```

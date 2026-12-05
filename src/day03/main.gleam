@@ -5,15 +5,6 @@ import gleam/list
 import gleam/string
 import utils
 
-fn unwrap(i: Result(a, e)) -> a {
-  let assert Ok(i) = i
-  i
-}
-
-fn range(a: Int, b: Int) -> List(Int) {
-  int.range(a, b, [], list.prepend) |> list.reverse
-}
-
 pub fn part01(content: String) -> String {
   let forest =
     content
@@ -21,13 +12,13 @@ pub fn part01(content: String) -> String {
     |> list.map(string.split(_, on: ""))
 
   let height = list.length(forest)
-  let width = list.first(forest) |> unwrap |> list.length
+  let width = list.first(forest) |> utils.unwrap |> list.length
 
   let trees =
-    list.zip(range(0, height), forest)
+    list.zip(utils.range(0, height), forest)
     |> list.map(fn(row) {
       row.1
-      |> list.zip(range(0, width), _)
+      |> list.zip(utils.range(0, width), _)
       |> list.filter_map(with: fn(i) {
         case i.1 {
           "#" -> Ok(#(row.0, i.0, i.1))
@@ -72,13 +63,13 @@ pub fn part02(content: String) -> String {
     |> list.map(string.split(_, on: ""))
 
   let height = list.length(forest)
-  let width = list.first(forest) |> unwrap |> list.length
+  let width = list.first(forest) |> utils.unwrap |> list.length
 
   let trees =
-    list.zip(range(0, height), forest)
+    list.zip(utils.range(0, height), forest)
     |> list.map(fn(row) {
       row.1
-      |> list.zip(range(0, width), _)
+      |> list.zip(utils.range(0, width), _)
       |> list.filter_map(with: fn(i) {
         case i.1 {
           "#" -> Ok(#(row.0, i.0, i.1))
